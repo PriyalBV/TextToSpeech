@@ -1,4 +1,4 @@
-# Text-to-Speech App 
+## Text-to-Speech App 
 
 A lightweight Text-to-Speech web application built to explore and experiment with browser-native APIs. This project uses the Web Speech API to convert user-provided text into spoken audio directly in the browser—no external services required.
 
